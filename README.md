@@ -1,16 +1,67 @@
-## 📱 Basic Shopping App
+# StackSphere
 
-### 🔎 Preview
-Coming soon!
+StackSphere is a Flutter question-and-answer app inspired by community Q&A platforms. Users can create questions, share answers, like posts, and manage their profile.
 
-### 📁 Description
-This is my first full-stack project. I developed stack overflow clone mobile application in Flutter. With this application, you can ask questions and answer other users questions. You may like questions and answers and you may change your profile,change your password, edit questions and delete questions, and edit answers and delete answers.
+## Features
 
-### 📶 API
-I developed the back-end part myself with node.js and mongodb and this project was developed with my back-end API. You can read and reach back-end part [here.](https://github.com/akaanuzman/learn_node/tree/master/question-answer-api)
+- Register, sign in, and recover or reset a password
+- Browse questions and view their answers
+- Create, edit, and delete questions
+- Add, edit, and delete answers
+- Like questions and answers
+- View and edit a user profile
+- Store authentication tokens with secure storage
 
-### 🧑🏻‍💻 Coding
-I tried to write the code of this project as clean as possible. I used provider state-management and used MVVM as the software architecture model. In terms of folders, the project proceeds through four main folders. The core folder contains structures such as extensions, singleton classes, base classes, network and token layers, theme operations and validators that I use in every project. The features folder is the part where the atomic widgets or components I have prepared specifically for this project or my managers are located. The products folder is the part where each screen is separated according to the MVMM software architecture model, and the design and API integration is done. Finally the uikit folder is ready-made design components that I use in every project. For example button, textfield, alert, skeleton list etc.
+## Built with
 
-### ‼️ Alert
-If you wanna run this project first you must setup and run backend part. You can find the back-end installation and repository [here.](https://github.com/akaanuzman/learn_node/tree/master/question-answer-api)
+- **Flutter** and **Dart**
+- **Provider** for state management
+- **MVVM-style** separation of views, view models, and models
+- **Dio** for HTTP requests
+- **flutter_secure_storage** for on-device token storage
+
+## Requirements
+
+- Flutter SDK with a Dart version allowed by `pubspec.yaml` (`>=2.18.2 <3.0.0`)
+- The companion Node.js and MongoDB backend running locally or at a reachable URL
+
+The backend source and setup instructions are available in the [question-answer API repository](https://github.com/akaanuzman/learn_node/tree/master/question-answer-api).
+
+## Getting started
+
+1. Clone this repository and open the project directory.
+2. Set up and start the backend using its installation instructions.
+3. Configure the API URL in [`lib/core/helpers/api.dart`](lib/core/helpers/api.dart). It currently defaults to:
+
+   ```dart
+   String baseUrl = "http://localhost:3030/api";
+   ```
+
+   Use an address reachable from the device or emulator running the app.
+
+4. Fetch dependencies and launch the app:
+
+   ```bash
+   flutter pub get
+   flutter run
+   ```
+
+## Run tests
+
+```bash
+flutter test
+```
+
+## Project structure
+
+```text
+lib/
+  core/       Shared API, navigation, theme, helpers, and utilities
+  features/   Reusable feature-level components
+  products/   App models, view models, and screens
+  uikit/      Reusable UI elements
+assets/       Images and localization resources
+test/         Flutter tests
+```
+
+The app's state is managed with Provider. Screens are organized by feature, with view models handling presentation logic and models representing application data.
