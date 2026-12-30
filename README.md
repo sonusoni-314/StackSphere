@@ -85,6 +85,15 @@ flutter run -d <device-id>
 flutter test
 ```
 
+## Future improvements
+
+- **Environment-based API configuration:** support separate development, staging, and production endpoints instead of editing the API URL in source.
+- **More ways to explore questions:** add sorting, topic filters, and pagination alongside the existing title search.
+- **Broader test coverage:** add focused unit, widget, and integration tests for authentication and question-and-answer workflows.
+- **More resilient networking:** improve request error handling, retry guidance, and feedback when the backend is unavailable.
+- **Accessibility and localization:** expand language support and continue improving screen-reader labels, text scaling, and contrast.
+- **Automated checks:** run formatting, analysis, tests, and platform build checks in CI.
+
 ## Troubleshooting
 
 - **Requests fail:** confirm the backend is running and `baseUrl` points to an address reachable from the selected device.
